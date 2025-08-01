@@ -1,0 +1,13 @@
+com/example/kafka/plugin/RealKafkaTemplate.class
+com/example/kafka/App.class
+com/example/kafka/plugin/CustomKafkaAutoConfig.class
+com/example/kafka/plugin/CustomKafkaConsumer.class
+com/example/kafka/plugin/CustomKafkaConsumerConfigurer.class
+com/example/kafka/plugin/CustomKafkaListener.class
+com/example/kafka/plugin/CustomKafkaBootstrapConfigurer.class
+com/example/kafka/plugin/CustomKafkaClient.class
+com/example/kafka/plugin/CustomKafkaProducer.class
+com/example/kafka/plugin/CustomKafkaTemplate.class
+com/example/kafka/plugin/EnableCustomKafka.class
+com/example/kafka/plugin/CustomKafkaBroker.class
+com/example/kafka/plugin/CustomKafkaProducerAnnotation.class

@@ -1,0 +1,13 @@
+/home/beast/Downloads/test/custom-kafka-plugin/src/main/java/com/example/kafka/plugin/CustomKafkaProducerAnnotation.java
+/home/beast/Downloads/test/custom-kafka-plugin/src/main/java/com/example/kafka/plugin/CustomKafkaConsumer.java
+/home/beast/Downloads/test/custom-kafka-plugin/src/main/java/com/example/kafka/plugin/CustomKafkaListener.java
+/home/beast/Downloads/test/custom-kafka-plugin/src/main/java/com/example/kafka/plugin/CustomKafkaBroker.java
+/home/beast/Downloads/test/custom-kafka-plugin/src/main/java/com/example/kafka/plugin/CustomKafkaBootstrapConfigurer.java
+/home/beast/Downloads/test/custom-kafka-plugin/src/main/java/com/example/kafka/plugin/CustomKafkaClient.java
+/home/beast/Downloads/test/custom-kafka-plugin/src/main/java/com/example/kafka/plugin/CustomKafkaProducer.java
+/home/beast/Downloads/test/custom-kafka-plugin/src/main/java/com/example/kafka/plugin/EnableCustomKafka.java
+/home/beast/Downloads/test/custom-kafka-plugin/src/main/java/com/example/kafka/App.java
+/home/beast/Downloads/test/custom-kafka-plugin/src/main/java/com/example/kafka/plugin/CustomKafkaAutoConfig.java
+/home/beast/Downloads/test/custom-kafka-plugin/src/main/java/com/example/kafka/plugin/CustomKafkaTemplate.java
+/home/beast/Downloads/test/custom-kafka-plugin/src/main/java/com/example/kafka/plugin/CustomKafkaConsumerConfigurer.java
+/home/beast/Downloads/test/custom-kafka-plugin/src/main/java/com/example/kafka/plugin/RealKafkaTemplate.java
